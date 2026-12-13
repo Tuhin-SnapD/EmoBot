@@ -48,4 +48,4 @@ zipp==3.23.0
 opencv-python==4.12.0.88
 
 # Other
-Pygments==2.19.2
+Pygments==2.20.0
