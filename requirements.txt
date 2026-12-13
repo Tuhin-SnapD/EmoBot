@@ -9,7 +9,7 @@ itsdangerous==2.2.0
 
 # Machine Learning & NLP
 transformers==4.40.2
-torch==2.5.1
+torch==2.13.0
 scikit-learn==1.6.1
 numpy==2.0.2
 scipy==1.13.1
